@@ -6,7 +6,7 @@ ENV CGO_ENABLED=0 GOOS=linux
 
 RUN go install tailscale.com/cmd/derper@latest
 
-FROM alpine:3.20@sha256:a4f4213abb84c497377b8544c81b3564f313746700372ec4fe84653e4fb03805
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 RUN apk add --no-cache ca-certificates \
     && addgroup -S derper \
